@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.3](https://github.com/matt-riley/mediacreator/compare/v0.3.2...v0.3.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.26.12 for stdlib vulnerabilities ([#8](https://github.com/matt-riley/mediacreator/issues/8)) ([0b10e05](https://github.com/matt-riley/mediacreator/commit/0b10e055b4c73b3e02f1eeb804c6460e2b0b177f))
+
 ## [0.3.2](https://github.com/matt-riley/mediacreator/compare/v0.3.1...v0.3.2) (2026-11-02)
 
 
